@@ -1,5 +1,5 @@
 <h1 id="wiki"><a title="Wiki" href="https://github.com/Dplayend/Just-Leveling/wiki" target="_blank" rel="noopener noreferrer">Just Leveling Wiki</a></h1>
-<details close=""><summary>Aptitudes</summary>
+<details open=""><summary>Aptitudes</summary>
 <ul>
 <li><a href="https://github.com/Dplayend/Just-Leveling/wiki/Strength">Strength</a></li>
 <li><a href="https://github.com/Dplayend/Just-Leveling/wiki/Constitution">Constitution</a></li>
