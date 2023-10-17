@@ -21,13 +21,55 @@ Building is the player's ability to create, build and break blocks. You can leve
 <ul>
 <li>Find buried treasure, the probability is 1/500 (0.2%) when dig in any type of dirt.</li>
 <li>Level Required: 20</li>
+<li>
+<details close=""><summary>Treasure Item List:</summary>
+
+    - Flint
+    - Clay Ball
+    - trashList:
+        * Feather
+        * Bone Meal
+    - lostToolList:
+        * Stick
+        * Wooden Pickaxe{Damage:59}
+        * Wooden Shovel{Damage:59}
+        * Wooden Axe{Damage:59}
+    - discList:
+        * Music Disc 13
+        * Music Disc Cat
+        * Music Disc Blocks
+        * Music Disc Chirp
+        * Music Disc Far
+        * Music Disc Mall
+        * Music Disc Mellohi
+        * Music Disc Stal
+        * Music Disc Strad
+        * Music Disc Ward
+        * Music Disc 11
+        * Music Disc Wait
+    - seedList:
+        * Beetroot Seeds
+        * Wheat Seeds
+        * Pumpkin Seeds
+        * Melon Seeds
+        * Brown Mushroom
+        * Red Mushroom
+    - mineralList:
+        * Raw Iron
+        * Raw Copper
+        * Raw Gold
+        * Coal
+        * Charcoal
+
+</details>
+</li>
 </ul>
 <img src="https://imgur.com/6ity7kc.png" alt="" width="20" height="20" />&nbsp;<strong>Convergence</strong>
 <ul>
 <li>Crafting some items will return part of the materials spent, the probability is (1/8 12.5%).</li>
 <li>Level Required: 30</li>
 <li>
-<details close=""><summary>Convergence Item List:</summary>
+<details close=""><summary>Convergenced Item List:</summary>
 
     - Iron Sword = Iron Ingot
     - Iron PickAxe = Iron Ingot
