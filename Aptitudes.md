@@ -1,3 +1,7 @@
+# Default Aptitudes
+## Strength
+## Constitution
+
 # Strength
 1
 # Constitution
