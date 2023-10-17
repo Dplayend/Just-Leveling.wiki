@@ -1,5 +1,5 @@
 # Default Aptitudes
-<details open="">
+<details close="">
 <summary>Strength</summary>
 <p>1</p>
 </details>
