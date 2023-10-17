@@ -13,11 +13,11 @@ Strength is the combat ability to fight enemies with weapons or bare hands. You 
 </ul>
 <img src="https://imgur.com/Tft9DTb.png" alt="" width="20" height="20" />&nbsp;<strong>Fighting Spirit</strong>
 <ul>
-<li>Weapon damage will increase by +0.5 if you only use one hand.</li>
-<li>Level Required: 10</li>
+<li>When you kill an enemy you will gain Strength I for 3 seconds.</li>
+<li>Level Required: 16</li>
 </ul>
 <img src="https://imgur.com/K5VV9gr.png" alt="" width="20" height="20" />&nbsp;<strong>Berserker</strong>
 <ul>
-<li>Weapon damage will increase by +0.5 if you only use one hand.</li>
-<li>Level Required: 10</li>
+<li>If you have less than or equal to 30% of your maximum health, all your attacks will become critical damage.</li>
+<li>Level Required: 30</li>
 </ul>
