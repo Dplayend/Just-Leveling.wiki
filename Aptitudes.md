@@ -1,5 +1,5 @@
 # Default Aptitudes
-## Strength
+<div class="spoiler"><p>Put your spoiler here.</p>
 ## Constitution
 
 # Strength
