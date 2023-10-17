@@ -2,3 +2,6 @@
 <p align="center"><img src="https://imgur.com/8ndKits.png" width="838" height="34" /></p>
 <p align="center"><img src="https://imgur.com/Vsaw6BJ.png" width="800" height="245" /> <img src="https://imgur.com/8ndKits.png" width="838" height="34" /></p>
 <p align="center">Just Leveling is a RPG inspired on <a title="Reskillable" href="https://www.curseforge.com/minecraft/mc-mods/reskillable" target="_blank" rel="noopener noreferrer">Reskillable mod</a>, now you have passives and skills, passives can upgrade to level 0 to 10, skills can enabled or disabled depending the level required, like reskillable the items have requirements and finally for the titles also have requirements, you can put it on you nameplate. Discover all skills and try to unlock all titles if you can.</p>
+<p align="center"><img src="https://imgur.com/8ndKits.png" width="838" height="34" /></p>
+<p align="center">(<img src="https://imgur.com/cOWQghI.gif" width="412" height="233" />)(<img src="https://imgur.com/SAFKa6h.png" width="412" height="233" />)&nbsp;<img src="https://imgur.com/w5u3rgN.gif" width="412" height="233" /></p>
+<p align="center"><img src="https://imgur.com/J0FQSK3.png" width="412" height="234" />&nbsp;<img src="https://imgur.com/AX5Xe1D.gif" width="412" height="233" /></p>
