@@ -1,6 +1,21 @@
-# Default
+# Aptitudes
+## Strength
+
+## Constitution
+
+## Dexterity
+
+## Defense
+
+## Intelligence
+
+## Building
+
+## Magic
+
+## Luck
 <details close="">
-<summary>Aptitudes</summary>
+<summary>##Aptitudes</summary>
 <details close="">
 <p>&nbsp;
 <summary>Strength</summary>
