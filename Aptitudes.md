@@ -1,7 +1,11 @@
 # Default
 <details close="">
 <summary>Aptitudes</summary>
-<details close=""><summary>Strength</summary></details>
+<details close="">
+<p>&nbsp;
+<summary>Strength</summary>
+</p>
+</details>
 <details close=""><summary>Constitution</summary></details>
 <details close=""><summary>Dexterity</summary></details>
 <details close=""><summary>Defense</summary></details>
