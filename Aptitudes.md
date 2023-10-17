@@ -1,3 +1,4 @@
+# Default
 <details close="">
 <summary>Aptitudes</summary>
 <details close=""><summary>Strength</summary></details>
