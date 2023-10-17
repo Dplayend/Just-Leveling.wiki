@@ -26,4 +26,55 @@ Building is the player's ability to create, build and break blocks. You can leve
 <ul>
 <li>Crafting some items will return part of the materials spent, the probability is (1/8 12.5%).</li>
 <li>Level Required: 30</li>
+<li>
+<details close=""><summary>Convergence Item List:</summary>
+
+    - Iron Sword = Iron Ingot
+    - Iron PickAxe = Iron Ingot
+    - Iron Axe Iron = Ingot
+    - Iron Shovel = Iron nugget
+    - Iron Hoe Iron = Ingot
+    - Golden Sword = Gold Ingot
+    - Golden PickAxe = Gold Ingot
+    - Golden Axe = Gold Ingot
+    - Golden PickAxe = Gold Ingot
+    - Golden Hoe = Gold Ingot
+    - Diamond Sword = Diamond
+    - Diamond PickAxe = Diamond
+    - Diamond Axe = Diamond
+    - Chainmail Helmet = Iron nugget
+    - Chainmail Chestplate = Iron nugget
+    - Chainmail Leggings = Iron nugget
+    - Chainmail Boots = Iron nugget
+    - Iron Helmet = Iron Ingot
+    - Iron Chestplate = Iron Ingot
+    - Iron Leggings = Iron Ingot
+    - Iron Boots = Iron Ingot
+    - Golden Helmet = Gold Ingot
+    - Golden Chestplate = Gold Ingot
+    - Golden Leggings = Gold Ingot
+    - Golden Boots = Gold Ingot
+    - Diamond Helmet = Diamond
+    - Diamond Chestplate = Diamond
+    - Diamond Leggings = Diamond
+    - Diamond Boots = Diamond
+    - Netherite upgrade Smithing Template = Diamond
+    - Sentry Armor Trim Smithing Template = Diamond
+    - Vex Armor Trim Smithing Template = Diamond
+    - Wild Armor Trim Smithing Template = Diamond
+    - Coast Armor Trim Smithing Template = Diamond
+    - Dune Armor Trim Smithing Template = Diamond
+    - Wayfinder Armor Trim Smithing Template = Diamond
+    - Raiser Armor Trim Smithing Template = Diamond
+    - Shaper Armor Trim Smithing Template = Diamond
+    - Host Armor Trim Smithing Template = Diamond
+    - Ward Armor Trim Smithing Template = Diamond
+    - Silence Armor Trim Smithing Template = Diamond
+    - Tide Armor Trim Smithing Template = Diamond
+    - Snout Armor Trim Smithing Template = Diamond
+    - Rib Armor Trim Smithing Template = Diamond
+    - Eye Armor Trim Smithing Template = Diamond
+    - Spire Armor Trim Smithing Template = Diamond
+</details>
+</li>
 </ul>
