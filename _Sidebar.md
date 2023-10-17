@@ -1,3 +1,5 @@
+# Just Leveling Wiki
+[Home](https://github.com/Dplayend/Just-Leveling/wiki)
 <details close="">
 <summary>Aptitudes</summary>
 <details close="">&nbsp;<summary>Strength</summary></details>
