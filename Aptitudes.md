@@ -1,2 +1,1 @@
-aaa
-#How to Registry a aptitude
+# How to Registry a aptitude
