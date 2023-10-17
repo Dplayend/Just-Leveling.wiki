@@ -1,5 +1,8 @@
 # Default Aptitudes
-<summary>1.18</summary>
+<details open="">
+<summary>Strength</summary>
+<p>1</p>
+</details>
 ## Constitution
 
 # Strength
