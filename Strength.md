@@ -1,5 +1,5 @@
 <h3 id="Description"><a title="Description" href="https://github.com/Dplayend/Just-Leveling/wiki/Strength#description" target="_blank" rel="noopener noreferrer">Description</a></h3>
-Strength is the combat ability to fight enemies with weapons or bare hands. You can level up the aptitude up to 32.
+Strength is the combat ability to fight enemies with weapons or bare hands. You can level up the aptitude to 32.
 <h3 id="Passives"><a title="Passives" href="https://github.com/Dplayend/Just-Leveling/wiki/Strength#passives" target="_blank" rel="noopener noreferrer">Passives</a></h3>
 <img src="https://imgur.com/Wdh4oOa.png" alt="" width="20" height="20" />&nbsp;<strong>Attack Damage (Lv.0 to Lv.10)</strong>
 <ul>
