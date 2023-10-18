@@ -9,7 +9,7 @@ Strength is the combat ability to fight enemies with weapons or bare hands. You 
 <img src="https://imgur.com/RAA9dfb.png" alt="" width="20" height="20" />&nbsp;<strong>Attack Knockback (Lv.0 to Lv.10)</strong>
 <ul>
 <li>knockback applied when you deals damage with physical attacks. You will gain +0.1 extra attack knockback per level.</li>
-<li>Level Required per aptitude level: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32.</li>
+<li>Level Required per aptitude level: 8, 14, 20, 26, 32.</li>
 </ul>
 <h3 id="Skills"><a title="Skills" href="https://github.com/Dplayend/Just-Leveling/wiki/Strength#skills" target="_blank" rel="noopener noreferrer">Skills</a></h3>
 <img src="https://imgur.com/4xnPGlQ.png" alt="" width="20" height="20" />&nbsp;<strong>One Handed</strong>
