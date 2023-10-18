@@ -6,7 +6,7 @@ Strength is the combat ability to fight enemies with weapons or bare hands. You 
 <li>Physical damage you can deal when you attack. You will gain +0.3 extra attack damage per level.</li>
 <li>Level Required per aptitude level: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32.</li>
 </ul>
-<img src="https://imgur.com/RAA9dfb.png" alt="" width="20" height="20" />&nbsp;<strong>Attack Knockback (Lv.0 to Lv.10)</strong>
+<img src="https://imgur.com/RAA9dfb.png" alt="" width="20" height="20" />&nbsp;<strong>Attack Knockback (Lv.0 to Lv.5)</strong>
 <ul>
 <li>knockback applied when you deals damage with physical attacks. You will gain +0.1 extra attack knockback per level.</li>
 <li>Level Required per aptitude level: 8, 14, 20, 26, 32.</li>
