@@ -1,10 +1,10 @@
 <h3 id="Description"><a title="Description" href="https://github.com/Dplayend/Just-Leveling/wiki/Dexterity#description" target="_blank" rel="noopener noreferrer">Description</a></h3>
 Dexterity is the agility, reflexes and balance when you using long-range weapons. You can level up the aptitude to 32.
 <h3 id="Passives"><a title="Passives" href="https://github.com/Dplayend/Just-Leveling/wiki/Dexterity#passives" target="_blank" rel="noopener noreferrer">Passives</a></h3>
-<img src="https://imgur.com/W6fo3mO.png" alt="" width="20" height="20" />&nbsp;<strong>Movement Speed (Lv.0 to Lv.10)</strong>
+<img src="https://imgur.com/W6fo3mO.png" alt="" width="20" height="20" />&nbsp;<strong>Movement Speed (Lv.0 to Lv.5)</strong>
 <ul>
 <li>Movement speed than player have. You will gain +0.01 extra extra movement speed per level.</li>
-<li>Level Required per aptitude level: 5, 8, 11, 14, 17, 20, 23, 26, 29, 32.</li>
+<li>Level Required per aptitude level: 8, 14, 20, 26, 32.</li>
 </ul>
 <img src="https://imgur.com/Ei5nKXC.png" alt="" width="20" height="20" />&nbsp;<strong>Projectile Damage (Lv.0 to Lv.5)</strong>
 <ul>
