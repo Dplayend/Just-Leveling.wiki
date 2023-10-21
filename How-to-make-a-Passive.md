@@ -1,4 +1,4 @@
-<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">1. Implement Just Leveling to your mod</a></h3>
+<h3><a href="https://github.com/Dplayend/Just-Leveling/blob/main/Passive%20Example/build.gradle" target="_blank">1. Implement Just Leveling to your mod (Press here to see the code)</a></h3>
 <p>Insert this into your build.gradle and then refresh your gradle project, finally regenerate your run configs:</p>
 <pre>
 plugins {
@@ -24,7 +24,7 @@ dependencies {
 }
 </pre>
 
-<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">2. Create a class to registry Passives</a></h3>
+<h3><a href="https://github.com/Dplayend/Just-Leveling/blob/main/Passive%20Example/src/main/java/com/dplayend/example/registry/Register.java" target="_blank">2. Create a class to registry Passives (Press here to see the code)</a></h3>
 The code for new Passive is this:
 <pre>
 new Passive(
@@ -46,10 +46,10 @@ new Passive(
 </pre>
 <img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/0557cac2-f031-4c89-b0c8-3b79c6c8c6f8.png" width="1300" height="413"/>
 
-<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">3. Registry the Passives in the Main Mod class</a></h3>
+<h3><a href="https://github.com/Dplayend/Just-Leveling/blob/main/Passive%20Example/src/main/java/com/dplayend/example/MyExampleMod.java" target="_blank">3. Registry the Passives in the Main Mod class (Press here to see the code)</a></h3>
 <img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/cac8d0ea-5cb3-44c5-9d08-2c795ae9daa7.png" width="1300" height="228"/>
 
-<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">4. Add lang and texture to the assets mod</a></h3>
+<h3><a href="https://github.com/Dplayend/Just-Leveling/tree/main/Passive%20Example/src/main/resources/assets/example" target="_blank">4. Add lang and texture to the assets mod (Press here to see the code)</a></h3>
 <pre>
 {
  "passive.example.new_passive" : "New Passive Example",
@@ -60,6 +60,6 @@ new Passive(
 
 ![image](https://github.com/Dplayend/Just-Leveling/assets/69760998/9c3a463d-541b-4736-80c1-d94e94d4c690)
 
-<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">5. Check if the Passive is Ready</a></h3>
+<h3><a href="https://github.com/Dplayend/Just-Leveling/tree/main/Passive%20Example" target="_blank">5. Check if the Passive is Ready (Press here to see the code)</a></h3>
 
 [![]()](https://github.com/Dplayend/Just-Leveling/assets/69760998/5a8aaa6e-fab2-49db-b4c0-2f24a19f522a.mp4)
