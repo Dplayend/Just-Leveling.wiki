@@ -39,10 +39,10 @@ new Passive(
     2, 4, 6, 8, 10
 )
 </pre>
-<img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/0557cac2-f031-4c89-b0c8-3b79c6c8c6f8.png" width="1300" height="600"/>
+<img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/0557cac2-f031-4c89-b0c8-3b79c6c8c6f8.png" width="1300" height="413"/>
 
 <h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">3. Registry the Passives in the Main Mod class</a></h3>
-<img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/cac8d0ea-5cb3-44c5-9d08-2c795ae9daa7.png" width="1300" height="331"/>
+<img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/cac8d0ea-5cb3-44c5-9d08-2c795ae9daa7.png" width="1300" height="228"/>
 
 <h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">4. Check if the Passive is Ready</a></h3>
 
