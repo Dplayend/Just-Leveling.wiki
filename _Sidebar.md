@@ -9,8 +9,12 @@
 <li><a href="https://github.com/Dplayend/Just-Leveling/wiki/Building">Building</a></li>
 <li><a href="https://github.com/Dplayend/Just-Leveling/wiki/Magic">Magic</a></li>
 <li><a href="https://github.com/Dplayend/Just-Leveling/wiki/Luck">Luck</a></li>
-</ul>
-</li>
-</ul>
+</details>
+</div>
+<details open=""><summary>Dev</summary>
+<ul>
+<li><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive">How to make a Passive</a></li>
+<li><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Skill">How to make a Skill</a></li>
+<li><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Title">How to make a Title</a></li>
 </details>
 </div>
