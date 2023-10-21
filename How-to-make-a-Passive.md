@@ -50,5 +50,5 @@ new Passive(
 <img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/cac8d0ea-5cb3-44c5-9d08-2c795ae9daa7.png" width="1300" height="228"/>
 
 <h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">4. Check if the Passive is Ready</a></h3>
-https://github.com/Dplayend/Just-Leveling/assets/69760998/961ad04d-f6f3-424f-ab3c-e22f2acab2b3
 
+[![]()](https://github.com/Dplayend/Just-Leveling/assets/69760998/961ad04d-f6f3-424f-ab3c-e22f2acab2b3.mp4)
