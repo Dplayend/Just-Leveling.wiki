@@ -1,5 +1,10 @@
 <h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">1. Implement Just Leveling to your mod</a></h3>
-Insert this into your build.gradle
+<p>Insert this into your build.gradle and then refresh your gradle project, finally regenerate your run configs:</p>
+<pre>
+plugins {
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+</pre>
 <pre>
 <span class="pl-en">repositories</span> {
     maven {
@@ -15,7 +20,7 @@ dependencies {
     // Forge dependencies
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
     // Just Leveling
-    implementation fg.deobf("curse.maven:JustLeveling-923753:4805228")
+    implementation fg.deobf("curse.maven:JustLeveling-923753:4809896")
 }
 </pre>
 
