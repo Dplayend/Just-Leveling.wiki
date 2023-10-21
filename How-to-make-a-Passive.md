@@ -49,6 +49,17 @@ new Passive(
 <h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">3. Registry the Passives in the Main Mod class</a></h3>
 <img src="https://github.com/Dplayend/Just-Leveling/assets/69760998/cac8d0ea-5cb3-44c5-9d08-2c795ae9daa7.png" width="1300" height="228"/>
 
-<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">4. Check if the Passive is Ready</a></h3>
+<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">4. Add lang and texture to the assets mod</a></h3>
+<pre>
+{
+ "passive.example.new_passive" : "New Passive Example",
+ "passive.example.new_passive.description" : "Increase the hearts."
+}
+</pre>
+<p>The texture sprite has to be 20x20 pixels</p>
 
-[![]()](https://github.com/Dplayend/Just-Leveling/assets/69760998/961ad04d-f6f3-424f-ab3c-e22f2acab2b3.mp4)
+![image](https://github.com/Dplayend/Just-Leveling/assets/69760998/9c3a463d-541b-4736-80c1-d94e94d4c690)
+
+<h3><a href="https://github.com/Dplayend/Just-Leveling/wiki/How-to-make-a-Passive#description" target="_blank">5. Check if the Passive is Ready</a></h3>
+
+[![]()](https://github.com/Dplayend/Just-Leveling/assets/69760998/5a8aaa6e-fab2-49db-b4c0-2f24a19f522a.mp4)
