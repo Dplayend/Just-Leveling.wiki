@@ -20,7 +20,7 @@ dependencies {
     // Forge dependencies
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
     // Just Leveling
-    implementation fg.deobf("curse.maven:JustLeveling-923753:4809896")
+    implementation fg.deobf("curse.maven:JustLeveling-923753:4810299")
 }
 </pre>
 
